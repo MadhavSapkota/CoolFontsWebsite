@@ -1,0 +1,220 @@
+{
+  "end_date": "2026-11-28",
+  "totals_7d": {
+    "clicks": 0,
+    "impressions": 201,
+    "ctr": 0.0
+  },
+  "totals_28d": {
+    "clicks": 0,
+    "impressions": 233,
+    "ctr": 0.0
+  },
+  "top_queries_28d": [
+    {
+      "query": "pretty fonts",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 67.42857142857143
+    },
+    {
+      "query": "cute fonts copy and paste",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 53.57142857142857
+    },
+    {
+      "query": "cute fonts copy paste",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 62
+    },
+    {
+      "query": "cool font copy and paste",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 42.36363636363637
+    },
+    {
+      "query": "cool fonts copy paste",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 60.27272727272727
+    },
+    {
+      "query": "pretty font",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 78.25
+    },
+    {
+      "query": "cool fonts copy and paste",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 78.66666666666667
+    },
+    {
+      "query": "cool fonts to copy and paste",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 27.5
+    },
+    {
+      "query": "pretty letter fonts",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 66.66666666666667
+    },
+    {
+      "query": "cute font copy paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 68
+    },
+    {
+      "query": "pretty fonts to copy and paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 61.25
+    },
+    {
+      "query": "cool fonts to copy paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 59.666666666666664
+    },
+    {
+      "query": "keyboard fonts copy and paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 73.33333333333333
+    },
+    {
+      "query": "preppy fonts copy and paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 60.333333333333336
+    },
+    {
+      "query": "pretty font copy paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 75.33333333333333
+    },
+    {
+      "query": "beautiful font copy and paste",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 91
+    },
+    {
+      "query": "beautiful fonts copy paste",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 88
+    },
+    {
+      "query": "cool fonts for copy and paste",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 64
+    },
+    {
+      "query": "cool lettering to copy and paste",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 89
+    },
+    {
+      "query": "copy and paste cool fonts",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 67.5
+    },
+    {
+      "query": "cute copy paste fonts",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 74
+    },
+    {
+      "query": "cute font copy and paste",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 73.5
+    },
+    {
+      "query": "nice fonts copy and paste",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 64
+    },
+    {
+      "query": "nice text",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 47.5
+    },
+    {
+      "query": "pretty fonts copy and paste",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 83.5
+    }
+  ],
+  "top_pages_28d": [
+    {
+      "page": "https://coolfontskeyboard.app/blog/pretty-fonts-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 192,
+      "ctr": 0,
+      "position": 62.369791666666664
+    },
+    {
+      "page": "https://coolfontskeyboard.app/",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 14.827586206896552
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/cool-fonts-keyboard.html",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 29.875
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/fancy-text-generator.html",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 25
+    }
+  ]
+}
