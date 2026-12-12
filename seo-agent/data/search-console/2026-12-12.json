@@ -1,0 +1,255 @@
+{
+  "end_date": "2026-12-09",
+  "totals_7d": {
+    "clicks": 3,
+    "impressions": 150,
+    "ctr": 0.02
+  },
+  "totals_28d": {
+    "clicks": 4,
+    "impressions": 423,
+    "ctr": 0.009456264775413711
+  },
+  "top_queries_28d": [
+    {
+      "query": "pretty fonts",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 67.81818181818181
+    },
+    {
+      "query": "cute fonts copy and paste",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 53.57142857142857
+    },
+    {
+      "query": "cute fonts copy paste",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 62.642857142857146
+    },
+    {
+      "query": "cool fonts copy paste",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 57.583333333333336
+    },
+    {
+      "query": "cool font copy and paste",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 42.36363636363637
+    },
+    {
+      "query": "pretty font",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 78.25
+    },
+    {
+      "query": "cool fonts copy and paste",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 78.66666666666667
+    },
+    {
+      "query": "cool fonts to copy and paste",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 27.5
+    },
+    {
+      "query": "pretty letter fonts",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 66.66666666666667
+    },
+    {
+      "query": "cool fonts keyboard",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "fb font changer",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 65.2
+    },
+    {
+      "query": "pretty fonts to copy and paste",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 54.8
+    },
+    {
+      "query": "coolfont",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 73
+    },
+    {
+      "query": "cute font copy paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 68
+    },
+    {
+      "query": "fonts for instagram",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 49.5
+    },
+    {
+      "query": "snapchat font",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 67.75
+    },
+    {
+      "query": "change facebook font",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 56.333333333333336
+    },
+    {
+      "query": "cool fonts to copy paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 59.666666666666664
+    },
+    {
+      "query": "cute font copy and paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 74
+    },
+    {
+      "query": "font changer for facebook",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 56
+    },
+    {
+      "query": "how to change font in snapchat",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 68.33333333333333
+    },
+    {
+      "query": "keyboard fonts copy and paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 73.33333333333333
+    },
+    {
+      "query": "preppy font",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 58.666666666666664
+    },
+    {
+      "query": "preppy fonts copy and paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 60.333333333333336
+    },
+    {
+      "query": "pretty font copy paste",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 75.33333333333333
+    }
+  ],
+  "top_pages_28d": [
+    {
+      "page": "https://coolfontskeyboard.app/blog/pretty-fonts-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 209,
+      "ctr": 0,
+      "position": 61.75598086124402
+    },
+    {
+      "page": "https://coolfontskeyboard.app/",
+      "clicks": 3,
+      "impressions": 60,
+      "ctr": 0.05,
+      "position": 26.133333333333333
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/snapchat-fonts-guide.html",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 66.23404255319149
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/facebook-font-changer.html",
+      "clicks": 0,
+      "impressions": 38,
+      "ctr": 0,
+      "position": 57.44736842105263
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/fonts-for-instagram.html",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 67.82352941176471
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/cool-fonts-keyboard.html",
+      "clicks": 1,
+      "impressions": 18,
+      "ctr": 0.05555555555555555,
+      "position": 17.77777777777778
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/preppy-fonts-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 51
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/fancy-text-generator.html",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 25
+    },
+    {
+      "page": "https://coolfontskeyboard.app/privacy.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    }
+  ]
+}
