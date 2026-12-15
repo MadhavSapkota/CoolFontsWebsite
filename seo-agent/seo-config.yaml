@@ -45,7 +45,7 @@ keyword_research:
   cluster_duplicate_overlap: 0.6
   same_feature_overlap: 0.5
   # Google Trends: no official API exists, so it is intentionally not used (unofficial scrapers break ToS/reliability).
-  minimum_monthly_searches: 1000   # owner's rule: 1,000+ searches, no upper limit
+  minimum_monthly_searches: 300    # owner's rule: 300+ searches, no upper limit
   require_low_ads_competition: true  # owner's rule: Keyword Planner competition must be Low
   rank_by: volume                  # highest verified search volume first
   maximum_organic_difficulty: 25   # applies when organic_difficulty_source: dataforseo

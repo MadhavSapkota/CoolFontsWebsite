@@ -131,7 +131,7 @@ def test_unverified_volume_is_never_invented(cfg):
 def test_owner_keyword_rule(cfg):
     i = scoring.score(cfg, {"keyword": "font generator", "volume": 1000000, "source": "google_ads_keyword_planner"}, [], {})
     assert i["feature"] == "font-styles" and scoring.qualifies(cfg, i) is None
-    assert cfg.get("keyword_research.minimum_monthly_searches") == 1000
+    assert cfg.get("keyword_research.minimum_monthly_searches") == 300
     assert cfg.get("keyword_research.require_low_ads_competition") is True and cfg.get("keyword_research.rank_by") == "volume"
 
 
