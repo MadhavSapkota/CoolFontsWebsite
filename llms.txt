@@ -2,6 +2,11 @@
 
 > Free-to-use web tools to copy fancy text, kaomoji and symbols, plus an Android font keyboard.
 
+## Common questions
+- Where can I copy and paste cool fonts for free? At https://coolfontskeyboard.app/: type text, tap a style, paste it.
+- Are they real fonts? Mostly no: they are Unicode characters, so some devices may show boxes.
+- Can I type them without copy and paste? Yes, with Cool Fonts Keyboard for Android.
+
 ## Tools
 - [Cool fonts generator, kaomoji, symbols and text art](https://coolfontskeyboard.app/)
 - [Android keyboard on Google Play](https://play.google.com/store/apps/details?id=com.sapkotamadhav.fonts.collections)

@@ -216,6 +216,10 @@ def write_llms(cfg: Config, articles: dict[str, Any]) -> Path:
     brand = cfg.get("project.brand_on_site", "Cool Fonts Keyboard")
     lines = [f"# {brand}", "",
              "> Free-to-use web tools to copy fancy text, kaomoji and symbols, plus an Android font keyboard.", "",
+             "## Common questions",
+             f"- Where can I copy and paste cool fonts for free? At {cfg.base_url}/: type text, tap a style, paste it.",
+             "- Are they real fonts? Mostly no: they are Unicode characters, so some devices may show boxes.",
+             "- Can I type them without copy and paste? Yes, with Cool Fonts Keyboard for Android.", "",
              "## Tools", f"- [Cool fonts generator, kaomoji, symbols and text art]({cfg.base_url}/)",
              f"- [Android keyboard on Google Play]({cfg.app_url})", "", "## Guides"]
     for a in sorted(articles.values(), key=lambda a: a["published"]):

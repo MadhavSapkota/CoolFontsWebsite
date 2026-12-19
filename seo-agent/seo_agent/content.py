@@ -130,6 +130,9 @@ Requirements:
 - Lead with what the searcher came to copy: put a tap-to-copy grid right after the intro. Offer something of our own, such as
   ready-made combinations. Keep explanations short and do not pad to reach a length.
 - Mention the app at most twice, naturally, only where it helps (e.g. typing styled text directly instead of copying and pasting). Do not link to external sites.
+- Title: keyword first. Use "Free" only for our web tools (never for the Android app), "Best" or "Top" only when the page offers a
+  selection, and the current year when the content is current.
+- Open each section with a direct, self-contained answer that an AI assistant could quote.
 - faqs: 3-5 real questions searchers ask, each answered in 2-4 sentences. Do not repeat body text verbatim.
   Put them ONLY in the faqs field: no FAQ heading or FAQ section inside body_html (the page renders it).
 Return JSON: {{"title": "SEO title <= 60 chars", "meta_description": "140-155 chars, compelling, no quotes",
