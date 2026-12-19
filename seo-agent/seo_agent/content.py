@@ -104,7 +104,11 @@ Return JSON: {{"intent": "informational|commercial|transactional|navigational", 
 "action": "new|update|skip", "target_page": str|null, "reason": str,
 "reader_questions": [str], "content_gaps": [str],
 "slug": "lowercase-hyphenated-max-6-words", "secondary_keywords": [str],
-"outline": [{{"h2": str, "h3": [str]}}], "app_relevance": "how the app genuinely helps this reader, using APP_FACTS only"}}"""
+"outline": [{{"h2": str, "h3": [str]}}],
+Outline rules: build the outline around what is specific to THIS topic. Do not reuse a standard template (for example the same
+"X vs emoji", "where to use", "why it shows as a box", "accessibility", "type on Android" sequence on every page); include
+such a section only when it matters for this query. If EXISTING_PAGES_ON_OUR_SITE already serves the same search, choose "update" or "skip".
+"app_relevance": "how the app genuinely helps this reader, using APP_FACTS only"}}"""
     return _json_call(cfg.get("content.model"), _sys(cfg), user)
 
 
@@ -123,6 +127,8 @@ Requirements:
 - body_html uses only <h2>, <h3>, <p>, <ul>, <ol>, <li>, <strong>, <em>, <a href>, <table>, <thead>, <tbody>, <tr>, <th>, <td>, plus the tap-to-copy grid <div class="kgrid"><button class="k" type="button">text to copy</button></div>. No <h1>.
 - Start with a 2-3 sentence intro that answers the query directly. At least 4 <h2> sections following the plan.
 - Include concrete, practical examples (real copyable styled text or kaomoji in tap-to-copy grids, exact steps on Android).
+- Lead with what the searcher came to copy: put a tap-to-copy grid right after the intro. Offer something of our own, such as
+  ready-made combinations. Keep explanations short and do not pad to reach a length.
 - Mention the app at most twice, naturally, only where it helps (e.g. typing styled text directly instead of copying and pasting). Do not link to external sites.
 - faqs: 3-5 real questions searchers ask, each answered in 2-4 sentences. Do not repeat body text verbatim.
   Put them ONLY in the faqs field: no FAQ heading or FAQ section inside body_html (the page renders it).

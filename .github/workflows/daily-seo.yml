@@ -100,7 +100,7 @@ jobs:
           git config user.name "seo-agent[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # Stage ONLY paths the agent owns or may safely edit.
-          git add blog sitemap.xml robots.txt seo-agent/data index.html privacy.html
+          git add blog sitemap.xml llms.txt robots.txt seo-agent/data index.html privacy.html
           git status --short
           if git diff --cached --quiet; then
             echo "No changes today."

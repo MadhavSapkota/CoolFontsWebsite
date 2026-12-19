@@ -24,7 +24,7 @@
 .related{border-top:1px solid var(--line);padding-top:8px}
 .related a{color:var(--ink)!important;text-decoration:none!important}
 .related a:hover{color:var(--acc)!important}
-@media(max-width:640px){.top nav{display:none}.post{font-size:1rem}}
+@media(max-width:640px){.post{font-size:1rem}.post table{display:block;overflow-x:auto}}
 .toc{font-size:.95rem;background:var(--soft);border-radius:16px;padding:14px 18px;line-height:2}
 .toc a{color:var(--acc);font-weight:600}
 .kgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;margin:14px 0}
@@ -59,4 +59,8 @@
 .tool{border-radius:12px;background:var(--card)}
 .tool-input{background:var(--bg)}
 .toc{border-radius:8px}
-.k{border-radius:8px}
+.k{border-radius:8px;white-space:normal;overflow-wrap:anywhere;min-width:0}
+/* Generators are built by script: cap the symbol grid and reserve the height so the article does not jump */
+.tool .kgrid{max-height:300px;overflow-y:auto}
+.tool[data-tool="symbols"]{min-height:560px}
+.tool[data-tool="fonts"]{min-height:742px}

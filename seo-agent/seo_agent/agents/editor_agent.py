@@ -31,3 +31,4 @@ def finalize(cfg: Config, articles: dict[str, Any], report: dict) -> None:
         if not any(c in x for x in report["changes"]):
             report["changes"].append(f"internal links refreshed: {c}")
     publisher.write_sitemap(cfg, articles)
+    publisher.write_llms(cfg, articles)

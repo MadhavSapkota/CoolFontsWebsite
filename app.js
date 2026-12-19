@@ -195,11 +195,19 @@ function copy(text) {
   t.classList.add("show"); clearTimeout(copy.t); copy.t = setTimeout(() => t.classList.remove("show"), 1400);
 }
 
+// Clickable divs need a role, a name and keyboard support
+function asButton(el, label) {
+  el.setAttribute("role", "button"); el.setAttribute("aria-label", label); el.tabIndex = 0;
+  el.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); el.click(); } });
+}
+
 function card(s, text) {
   const el = document.createElement("div");
   el.className = "card" + (METAL[s.name] ? " " + METAL[s.name] : "");
   const out = s.fn(text || "Cool Fonts");
   el.innerHTML = `<div class="name"></div><div class="out"></div><div class="acts"><button class="fav ${favs.has(s.name) ? "on" : ""}" title="Favorite">★</button><button class="copy-pill">Copy</button></div>`;
+  el.querySelector(".copy-pill").setAttribute("aria-label", "Copy " + s.name);
+  el.querySelector(".fav").setAttribute("aria-label", "Favorite " + s.name);
   el.querySelector(".name").textContent = (S.indexOf(s) + 1) + ". " + s.name;
   el.querySelector(".out").textContent = out;
   el.onclick = e => {
@@ -253,7 +261,7 @@ function renderKao() {
   $("#kao").innerHTML = "";
   KAOMOJI[kcat].forEach(k => {
     const d = document.createElement("div"); d.className = "kao"; d.textContent = k; d.title = k;
-    d.onclick = () => copy(k); $("#kao").appendChild(d);
+    d.onclick = () => copy(k); asButton(d, "Copy " + k); $("#kao").appendChild(d);
   });
 }
 
@@ -402,7 +410,7 @@ function renderBio() {
     [...items, ...items].forEach(([font, label, tpl], i) => {
       const out = bioText(tpl, font, name);
       const d = document.createElement("div"); d.className = "bio-card";
-      if (i >= items.length) d.setAttribute("aria-hidden", "true");
+      if (i >= items.length) d.setAttribute("aria-hidden", "true"); else asButton(d, "Copy " + label + " bio");
       d.innerHTML = `<div class="bio-top"><span class="bio-label"></span><span class="copy-pill">Copy</span></div><pre></pre>`;
       d.querySelector(".bio-label").textContent = bioTab + " · " + label;
       d.querySelector("pre").textContent = out;

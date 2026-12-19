@@ -137,7 +137,13 @@ def pick_related(cfg: Config, articles: dict[str, Any], slug: str, n: int = 4) -
         same_cluster = 3 if cluster_of(cfg, a["keyword"]) == my_feat else 0  # same-feature links first
         scored.append((len(mine & other) + same_cluster, a["published"], s, a))
     scored.sort(key=lambda x: (-x[0], x[1]), reverse=False)
-    out = [{"href": article_href(cfg, s), "title": a["h1"]} for _, _, s, a in scored[:n]]
+    picked = [s for _, _, s, _ in scored[:n]]
+    # The last slot goes to the next article by publish date, so every article gets at least one inbound link.
+    order = sorted(articles, key=lambda s: (articles[s]["published"], s))
+    nxt = order[(order.index(slug) + 1) % len(order)]
+    if n and nxt != slug and nxt not in picked:
+        picked = picked[:n - 1] + [nxt]
+    out = [{"href": article_href(cfg, s), "title": articles[s]["h1"]} for s in picked]
     if len(out) < n:
         from .agents import conversion_agent
         land = conversion_agent.landing_link(cfg, me)
@@ -202,6 +208,20 @@ def write_sitemap(cfg: Config, articles: dict[str, Any]) -> Path:
         f"  <url>\n    <loc>{html.escape(u)}</loc>\n" + (f"    <lastmod>{m}</lastmod>\n" if m else "") + "  </url>" for u, m in rows)
     out = cfg.site_root / "sitemap.xml"
     out.write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n', encoding="utf-8")
+    return out
+
+
+def write_llms(cfg: Config, articles: dict[str, Any]) -> Path:
+    """Plain-text index of the site for AI assistants (/llms.txt)."""
+    brand = cfg.get("project.brand_on_site", "Cool Fonts Keyboard")
+    lines = [f"# {brand}", "",
+             "> Free-to-use web tools to copy fancy text, kaomoji and symbols, plus an Android font keyboard.", "",
+             "## Tools", f"- [Cool fonts generator, kaomoji, symbols and text art]({cfg.base_url}/)",
+             f"- [Android keyboard on Google Play]({cfg.app_url})", "", "## Guides"]
+    for a in sorted(articles.values(), key=lambda a: a["published"]):
+        lines.append(f"- [{a['h1']}]({article_url(cfg, a['slug'])}): {a.get('summary') or a['meta_description']}")
+    out = cfg.site_root / "llms.txt"
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
     return out
 
 

@@ -30,7 +30,9 @@
     if (document.getElementById("cf-consent")) return;
     var b = document.createElement("div");
     b.id = "cf-consent"; b.setAttribute("role", "region"); b.setAttribute("aria-label", "Analytics choice");
+    var small = window.innerWidth <= 640;
     b.style.cssText = "position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:460px;margin:auto;padding:14px 16px;border-radius:16px;background:#1f1a2e;color:#fff;font:14px/1.45 system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.3)";
+    if (small) { b.style.padding = "10px 12px"; b.style.fontSize = "12px"; b.style.lineHeight = "1.35"; }
     var p = document.createElement("div");
     p.textContent = "May we use Google Analytics to count visits and Play Store clicks? Google may also use this for ad measurement. No personalized ads here. Text you type stays on your device.";
     var row = document.createElement("div"); row.style.cssText = "display:flex;gap:8px;margin-top:10px";
