@@ -221,7 +221,7 @@ def write_llms(cfg: Config, articles: dict[str, Any]) -> Path:
              "- Are they real fonts? Mostly no: they are Unicode characters, so some devices may show boxes.",
              "- Can I type them without copy and paste? Yes, with Cool Fonts Keyboard for Android.", "",
              "## Tools", f"- [Cool fonts generator, kaomoji, symbols and text art]({cfg.base_url}/)",
-             f"- [Android keyboard on Google Play]({cfg.app_url})", "", "## Guides"]
+             f"- [Android keyboard on Google Play]({cfg.app_url})", f"- [About this site]({cfg.base_url}/about.html)", "", "## Guides"]
     for a in sorted(articles.values(), key=lambda a: a["published"]):
         lines.append(f"- [{a['h1']}]({article_url(cfg, a['slug'])}): {a.get('summary') or a['meta_description']}")
     out = cfg.site_root / "llms.txt"

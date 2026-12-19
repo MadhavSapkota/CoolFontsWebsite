@@ -48,6 +48,7 @@ def site(tmp_path, monkeypatch):
     shutil.copy(REPO / "blog" / "blog.css", root / "blog" / "blog.css")
     (root / "icon.png").write_text("x")
     (root / "style.css").write_text("x")
+    (root / "about.html").write_text("<!doctype html><html><head><title>About</title></head><body><h1>About</h1></body></html>")
     (root / "privacy.html").write_text("<!doctype html><html><head><title>Privacy Policy | Cool Fonts</title></head><body><h1>Privacy</h1></body></html>")
     page = '<!doctype html><html><head><title>{t}</title><meta name="description" content="{d}"></head><body><h1>{t}</h1><p>{b}</p></body></html>'
     (root / "index.html").write_text(page.format(t="Cool Fonts Keyboard: 1000+ fonts", d="Copy cool fonts and kaomoji, or type them in any app with the Cool Fonts Android keyboard.", b="fonts"))

@@ -10,7 +10,7 @@ site:
   root_dir: "."                              # repo folder served by GitHub Pages
   blog_dir: "blog"
   # Hand-built pages listed in the sitemap. The agent never rewrites their layout.
-  static_pages: ["index.html", "privacy.html"]
+  static_pages: ["index.html", "about.html", "privacy.html"]
   exclude_from_audit: []
   # Queries a hand-built page already satisfies.
   page_targets:
