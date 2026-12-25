@@ -1,0 +1,311 @@
+{
+  "end_date": "2026-12-22",
+  "totals_7d": {
+    "clicks": 7,
+    "impressions": 793,
+    "ctr": 0.008827238335435058
+  },
+  "totals_28d": {
+    "clicks": 11,
+    "impressions": 1177,
+    "ctr": 0.009345794392523364
+  },
+  "top_queries_28d": [
+    {
+      "query": "\u2661",
+      "clicks": 0,
+      "impressions": 75,
+      "ctr": 0,
+      "position": 9.346666666666666
+    },
+    {
+      "query": "fb font changer",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 61.36842105263158
+    },
+    {
+      "query": "pretty fonts",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 68.5
+    },
+    {
+      "query": "heart copy and paste",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 18.6
+    },
+    {
+      "query": "coolfont",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 56.22222222222222
+    },
+    {
+      "query": "cool fonts keyboard",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 8.375
+    },
+    {
+      "query": "copy and paste meaning in love",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "query": "cute fonts copy and paste",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 53.75
+    },
+    {
+      "query": "cool fonts copy paste",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 61.42857142857143
+    },
+    {
+      "query": "fonts for instagram",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 49.833333333333336
+    },
+    {
+      "query": "love symbols",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 21.833333333333332
+    },
+    {
+      "query": "art copy",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 9.8
+    },
+    {
+      "query": "cool fonts for instagram",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 86
+    },
+    {
+      "query": "cool fonts to copy and paste",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 27.8
+    },
+    {
+      "query": "cute fonts copy paste",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 79
+    },
+    {
+      "query": "pretty font",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 77.4
+    },
+    {
+      "query": "pretty fonts to copy and paste",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 54.8
+    },
+    {
+      "query": "cool font copy and paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 28
+    },
+    {
+      "query": "cool fonts copy and paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 89
+    },
+    {
+      "query": "face symbols",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 19.75
+    },
+    {
+      "query": "font changer for facebook",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 58.75
+    },
+    {
+      "query": "heart symbol copy and paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 41.5
+    },
+    {
+      "query": "heart symbol copy paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 21.75
+    },
+    {
+      "query": "love symbols copy and paste",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 15
+    },
+    {
+      "query": "snapchat font",
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 67.75
+    }
+  ],
+  "top_pages_28d": [
+    {
+      "page": "https://coolfontskeyboard.app/blog/love-symbols-copy-and-paste.html",
+      "clicks": 4,
+      "impressions": 311,
+      "ctr": 0.012861736334405145,
+      "position": 8.315112540192926
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/heart-symbol-copy-and-paste.html",
+      "clicks": 1,
+      "impressions": 259,
+      "ctr": 0.003861003861003861,
+      "position": 17.833976833976834
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/pretty-fonts-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 133,
+      "ctr": 0,
+      "position": 62.18796992481203
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/face-symbols-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 105,
+      "ctr": 0,
+      "position": 25.561904761904763
+    },
+    {
+      "page": "https://coolfontskeyboard.app/",
+      "clicks": 3,
+      "impressions": 93,
+      "ctr": 0.03225806451612903,
+      "position": 23.70967741935484
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/facebook-font-changer.html",
+      "clicks": 1,
+      "impressions": 73,
+      "ctr": 0.0136986301369863,
+      "position": 55.75342465753425
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/fonts-for-instagram.html",
+      "clicks": 0,
+      "impressions": 48,
+      "ctr": 0,
+      "position": 69.4375
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/snapchat-fonts-guide.html",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 66.23404255319149
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/text-art-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0,
+      "position": 17.257142857142856
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/cool-fonts-keyboard.html",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 0.047619047619047616,
+      "position": 8.80952380952381
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/custom-fonts-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 12.470588235294118
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/preppy-fonts-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 49.733333333333334
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/cute-fonts-copy-and-paste.html",
+      "clicks": 1,
+      "impressions": 10,
+      "ctr": 0.1,
+      "position": 20.3
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/old-english-font-generator.html",
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 32.14285714285714
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/cursive-fonts-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "page": "https://coolfontskeyboard.app/blog/discord-font-copy-and-paste.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "page": "https://coolfontskeyboard.app/privacy.html",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    }
+  ]
+}
